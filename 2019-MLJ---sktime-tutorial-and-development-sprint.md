@@ -13,7 +13,7 @@ We’d like to invite all interested parties to apply for our tutorial and devel
 
 **depending on applications received and applicants’ availabilities.**
 
-We are interested in both Python or Julia users and machine-learning enthusiasts, and those with no prior experience, but who are keen to learn and try out our packages and give your honest feedback.
+We are interested in both Python or Julia users and machine-learning enthusiasts, and those with no prior experience, but who are keen to learn and try out our packages on **your use case** and give your honest feedback.
 
 Travel to, and accommodation in London will be covered subject to successful application - *see funding conditions and further important details below*.
 
