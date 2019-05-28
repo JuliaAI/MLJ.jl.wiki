@@ -19,7 +19,7 @@ Travel to, and accommodation in London will be covered subject to successful app
 
 The aim of this gathering is to:
 
-- Conduct first-line user testing of our latest stable version (beginners)
+- Conduct first-line user testing (e.g. **your use case**) of our latest stable version (beginners)
 
 - Creation of tutorials, improvement of documentation (intermediate)
 
