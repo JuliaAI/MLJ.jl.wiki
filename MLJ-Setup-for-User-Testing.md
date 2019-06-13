@@ -1,7 +1,3 @@
-## 2019 MLJ \& sktime tutorial and development sprint
-
-# MLJ Setup for User Testing
-
 These instructions are aimed at users with little or no prior
 experience of Julia. 
 
