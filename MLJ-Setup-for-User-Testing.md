@@ -85,7 +85,6 @@ Pkg.activate("sprint", shared=true)
 ### Other ways to interact with Julia
 
 There is an Emacs `julia-repl`
-[mode](https://github.com/tpapp/julia-repl/tree/71380e8139e28ea527a85ddb9146f2980d62c1f8)
+[mode](https://github.com/tpapp/julia-repl/tree/71380e8139e28ea527a85ddb9146f2980d62c1f8), a VS Code [extension](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia), 
 and a Julia IDE called [Juno](https://junolab.org).
-
 
