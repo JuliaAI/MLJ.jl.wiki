@@ -48,7 +48,7 @@ manager, you can then run these commands at the `julia> ` prompt:
 model = DecisionTreeRegressor(max_depth=4)  # instantiate model
 ```
 
-Other auxilliary packages you may want to add to `sprint` already include:
+Other auxilliary packages you may want to add to `sprint` now are:
 DataFrames, RDatasets, Plots (for plotting), and either PyPlot or
 Plotly (plotting backends). To use these packages use the `using`
 command from the REPL prompt.
