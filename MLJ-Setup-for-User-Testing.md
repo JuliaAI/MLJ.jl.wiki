@@ -74,8 +74,7 @@ functionality and tour some MLJ's features:
 
 - Run `juptyer notebook tour.ipynb` from the subdirectory `examples/tour/`
 
-Interaction with the package manager from a notebook is more
-awkward. To activate your `sprint` environment you run a cell with
+The notebooks in `examples` activate and instantiate locally defined environments (given by the Project.toml and ManifestFile.toml files) so no need to worry about that. If you do want to activate your `sprint` environment from a notebook then you need to run a cell with
 this code in it:
 
 ```julia
