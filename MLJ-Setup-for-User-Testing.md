@@ -24,8 +24,8 @@ Create an enviroment `sprint` for MLJ user testing as follows:
 
 ```julia
 activate --shared sprint
-add MLJ
-add MLJModels
+add MLJ#master
+add MLJModels#master
 ```
 
 Hit  `delete` to exit the  package manager.
