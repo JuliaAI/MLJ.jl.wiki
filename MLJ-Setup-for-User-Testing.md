@@ -88,3 +88,13 @@ There is an Emacs `julia-repl`
 [mode](https://github.com/tpapp/julia-repl/tree/71380e8139e28ea527a85ddb9146f2980d62c1f8), a VS Code [extension](https://marketplace.visualstudio.com/items?itemName=julialang.language-julia), 
 and a Julia IDE called [Juno](https://junolab.org).
 
+### Working with tabular data
+
+MLJ supports all the Julia in and out-of-memory formats for tabular data which additionally implement a common API specified in [Tables.jl](https://github.com/JuliaData/Tables.jl). The most familiar in-memory format for python and R users is the `DataFrame` format from [DataFrames.jl](https://github.com/JuliaData/DataFrames.jl). DataFrame objects are read from CSV-like files using a separate package, [CSV.jl](https://github.com/JuliaData/CSV.jl), as in this example (add CSV to your environment if necessary):
+
+```julia
+using CSV
+df = CSV.read("iris.csv")
+df.sepal_length == df[1]  # true
+df[1:10, :]               # first 10 rows
+```
