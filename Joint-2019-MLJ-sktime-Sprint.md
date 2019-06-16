@@ -1,3 +1,5 @@
+## Jun 17-21
+
 ### Day 1 – Introductions, tutorials, user testing.
 
 9-10am arrival, registration, breakfast
