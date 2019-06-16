@@ -98,3 +98,5 @@ df = CSV.read("iris.csv")
 df.sepal_length == df[1]  # true
 df[1:10, :]               # first 10 rows
 ```
+
+A very basic but up-do-date tutorial on using DataFrames is [here](https://www.techiediaries.com/julia-data-science-tutorial-dataframe-csv/).
