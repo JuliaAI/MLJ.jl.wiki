@@ -1,10 +1,10 @@
 If you are interested in writing a notebook to demonstrate the use of a specific model, then:
 
-- Check the existing examples and MLJ issues labelled "tutorial" to check any existing tutorial or "claim"
+- Check out the existing examples in examples/ and any MLJ issues labelled "tutorial" to avoid duplication
 
-- Open an issue on MLJ (eg, "Add tutorial for SVMClassifier") 
+- Open an issue on MLJ (eg, "Add tutorial for SVMClassifier") to stake your "claim"
 
-- label the issue "tutorial"
+- Label the issue "tutorial"
 
 Each tutorial will live in a separate subdirectory of examples/ and will ideally include the relevant Project.toml file and Manifest.toml file along with the .jl script or notebook. In that case, to ensure the matching environment is loaded by the script, you can include these lines in the header:
 
@@ -14,6 +14,8 @@ using Pkg
 Pkg.activate(@__DIR__)
 Pkg.instantiate()
 ```
+
+To finish, make a pull request to have you example merged. 
 
 To obtain a list of models in MLJ, just use `models()`. Here a expanded, lightly edited version of the current output (package names removed):
 
