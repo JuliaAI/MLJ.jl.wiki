@@ -1,0 +1,27 @@
+### General
+
+[Schedule](https://github.com/alan-turing-institute/MLJ.jl/wiki/Joint-2019-MLJ-sktime-Sprint---Schedule)
+
+[Setting up](https://github.com/alan-turing-institute/MLJ.jl/wiki/MLJ-Setup-for-User-Testing) Julia/MLJ 
+
+MLJ [Documentation](https://alan-turing-institute.github.io/MLJ.jl/dev/)
+
+MLJ [tour](https://github.com/alan-turing-institute/MLJ.jl/tree/master/examples/tour)
+
+Julia [package documentation](https://pkg.julialang.org/docs/)
+
+[MLJ/examples](https://github.com/alan-turing-institute/MLJ.jl/tree/master/examples)
+
+### Day One
+
+[Introductory demo](https://github.com/alan-turing-institute/MLJ.jl/blob/master/examples/2019_sprint_demo)
+
+[Exercises for Day 1](https://github.com/alan-turing-institute/MLJ.jl/wiki/2019-Sprint---Exercises-for-Day-1)
+
+[List of models and intructions](https://github.com/alan-turing-institute/MLJ.jl/wiki/Writing-example-notebooks-for-MLJ-registered-models) for contributing model tutorials 
+
+### Day two
+
+[The MLJ model API specification](https://alan-turing-institute.github.io/MLJ.jl/dev/adding_models_for_general_use/)
+
+
