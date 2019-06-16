@@ -1,6 +1,8 @@
 These instructions are aimed at users with little or no prior
 experience of Julia. 
 
+**Important note.** Query any method's doc string in Julia with `?methodname` at the REPL prompt. 
+
 ### Essentials
 
 - [Download](https://julialang.org/downloads/) and install Julia. 
