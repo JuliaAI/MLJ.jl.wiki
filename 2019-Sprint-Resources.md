@@ -20,8 +20,9 @@ Julia [package documentation](https://pkg.julialang.org/docs/)
 
 [List of models and intructions](https://github.com/alan-turing-institute/MLJ.jl/wiki/Writing-example-notebooks-for-MLJ-registered-models) for contributing model tutorials 
 
+[Folder for user testing notebooks and posting general comments](https://drive.google.com/open?id=1xRjd0UgodrhrkpxYKXDWlEv0bFvDCAs1CABMg14WElY)
+
 ### Day two
 
 [The MLJ model API specification](https://alan-turing-institute.github.io/MLJ.jl/dev/adding_models_for_general_use/)
-
 
