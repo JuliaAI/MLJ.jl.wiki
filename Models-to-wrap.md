@@ -12,5 +12,9 @@ Turing.jl #157 for probabilistic programming, subject of special session Wednesd
 
 Flux.jl work-in-progress Ayush/Anthony, subject of special session Thursday
 
+LightGBM.jl - packages needs TLC (binaries not automatically built for this wrap of C)
+
+XGBoost.jl - has existing MLJ wraps but package needs TLC (binaries not building reliably)
+
 Also **suggestions for models in other packages eagerly sought**.
 
