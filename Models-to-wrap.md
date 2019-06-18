@@ -1,5 +1,7 @@
 Relatively easy wraps are the SckitLearn.jl models, presently being wrapped one-at-a-time. Checkout [regressor metadata](https://github.com/alan-turing-institute/MLJ.jl/blob/master/material/sklearn_reggressors.csv) for scikit-learn learners that are regressors (needs checking), which are the easiest ones to wrap. Can use ElasticNet (already done) in MLJModels/src/ScikitLearn.jl as a template, which is where new wraps will also live. Check the models do not already have implementations by entering `models()` in MLJ.
 
+A template for deterministic classifiers is SVMClassifer in MLJModels/src/ScikitLearn.jl.
+
 ManifoldLearning.jl #161 contains transformers, Isomap, Diffusion maps, Laplacian Eigenmaps, Locally Linear Embedding, Hessian Eigenmaps, Local Tangent Space Alignment.
 
 LowRankModels.jl #44 contains transformers PCA (iterative version) QPCA, Means, robust PCA, among others.
