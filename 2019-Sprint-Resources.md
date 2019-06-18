@@ -27,5 +27,3 @@ Julia [package documentation](https://pkg.julialang.org/docs/)
 [List of models and intructions](https://github.com/alan-turing-institute/MLJ.jl/wiki/Writing-example-notebooks-for-MLJ-registered-models) for contributing model tutorials 
 
 [The MLJ model API specification](https://alan-turing-institute.github.io/MLJ.jl/dev/adding_models_for_general_use/) (detailed guide on adding new models)
-
-[Metadata](https://github.com/alan-turing-institute/MLJ.jl/blob/master/material/sklearn_reggressors.csv) for scikit-learn learners that are apparently regressors (needs checking). These are candidates for implementing the MLJ model interface. Can use ElasticNet (already done) in MLJModels/src/ScikitLearn.jl as a template, which is where new wraps will also live. Check the models do not already have implementations by entering `models()` in MLJ.
