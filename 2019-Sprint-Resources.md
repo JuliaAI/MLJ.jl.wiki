@@ -27,3 +27,5 @@ Julia [package documentation](https://pkg.julialang.org/docs/)
 [List of models and intructions](https://github.com/alan-turing-institute/MLJ.jl/wiki/Writing-example-notebooks-for-MLJ-registered-models) for contributing model tutorials 
 
 [The MLJ model API specification](https://alan-turing-institute.github.io/MLJ.jl/dev/adding_models_for_general_use/) (detailed guide on adding new models)
+
+[Some model candidate for wrapping](https://github.com/alan-turing-institute/MLJ.jl/wiki/Models-to-wrap)
