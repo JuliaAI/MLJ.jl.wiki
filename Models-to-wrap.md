@@ -8,6 +8,8 @@ LowRankModels.jl #44 contains transformers PCA (iterative version) QPCA, Means, 
 
 MultivariateStats.jl #167 contains transformers kernalPCA, ICA, among others
 
+ElasticNet.jl is a pure Julia elastic net implementation
+
 Stheno.jl #57 for Guassian processes (regression, as a start; classification is trickier) - more challenging wrap
 
 Turing.jl #157 for probabilistic programming, subject of special session Wednesday
