@@ -12,4 +12,5 @@ Turing.jl #157 for probabilistic programming, subject of special session Wednesd
 
 Flux.jl work-in-progress Ayush/Anthony, subject of special session Thursday
 
+Also **suggestions for models in other packages eagerly sought**.
 
