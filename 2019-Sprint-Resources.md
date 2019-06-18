@@ -28,4 +28,4 @@ Julia [package documentation](https://pkg.julialang.org/docs/)
 
 [The MLJ model API specification](https://alan-turing-institute.github.io/MLJ.jl/dev/adding_models_for_general_use/) (detailed guide on adding new models)
 
-[Some model candidate for wrapping](https://github.com/alan-turing-institute/MLJ.jl/wiki/Models-to-wrap)
+[Some model candidates for wrapping](https://github.com/alan-turing-institute/MLJ.jl/wiki/Models-to-wrap)
